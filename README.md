@@ -79,7 +79,7 @@ EWS, escalate_to_clinician, data_quality_flag`
 | Dataset | Use | Source / licence |
 |---|---|---|
 | Disease Diagnosis Dataset (2,000 simulated records) | training, cross-validation, test submission | Kaggle, s3programmer, CC0. Provided by the organisers; not redistributed here |
-| Human Vital Sign Dataset | **external testing only** (Track 3B): validate the EWS and escalation logic on vital-sign readings against its `Risk Category` label | Kaggle, user nasirayub2: https://www.kaggle.com/datasets/nasirayub2/human-vital-sign-dataset. Check the licence on the dataset page before redistribution; the CSV is not included in this repository |
+| Human Vital Sign Dataset | **external testing only** (Track 3B): validate the EWS and escalation logic on vital-sign readings against its `Risk Category` label | Kaggle, user nasirayub2: https://www.kaggle.com/datasets/nasirayub2/human-vital-sign-dataset.|
 
 How the external dataset is used: it has vitals (heart rate, respiratory rate, temperature, SpO2, systolic /
 diastolic BP, age, gender) and a High / Low `Risk Category`, but **no symptoms and no diagnosis**. The models are
